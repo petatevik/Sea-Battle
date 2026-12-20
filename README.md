@@ -1,8 +1,8 @@
+![Sea Battle gameplay](docs/gameplay.png)
+
 # Sea Battle
 
 A Java desktop strategy game in which the player hunts a randomly deployed fleet on an 8 × 8 board within a limited number of moves. Built with Java Swing and object-oriented programming principles, the graphical interface integrates directly with the game engine.
-
-![Sea Battle gameplay](docs/gameplay.png)
 
 ## Features
 
